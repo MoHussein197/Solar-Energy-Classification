@@ -168,6 +168,7 @@ jupyter
 
 ---
 
-## 📄 License
+## 👤 Author
 
-This project was developed as part of the **GCI World 2026 April** internship program at the University of Tokyo Global Consumer Intelligence Course.
+**Mohamed Hussein Kamal**
+[LinkedIn](https://linkedin.com/in/mohamed-hussein) · [GitHub](https://github.com/MoHussein197)
